@@ -1,0 +1,7 @@
+{
+  "name": "Farcaster Punks",
+  "description": "Mint Farcaster Punks on Base \u2014 public mint UI",
+  "url": "https://farcaster-punks-mint-6krc.vercel.app/",
+  "iconUrl": "https://farcaster-punks-mint-6krc.vercel.app/assets/bg-grid.png",
+  "chainId": 8453
+}
