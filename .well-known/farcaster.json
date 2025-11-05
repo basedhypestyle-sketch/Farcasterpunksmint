@@ -1,0 +1,7 @@
+{
+  "accountAssociation": {
+    "header": "PASTE_HEADER_FROM_WARPCAST_HERE",
+    "payload": "PASTE_PAYLOAD_FROM_WARPCAST_HERE",
+    "signature": "PASTE_SIGNATURE_FROM_WARPCAST_HERE"
+  }
+}
